@@ -1,0 +1,14 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded ONNX model weights & voice configs (fetched via download_models.py)
+piper/*.onnx
+piper/*.onnx.json
+kitten-tts-nano-0.2/*.onnx
+kitten-tts-nano-0.2/*.npz
+kitten-tts-nano-0.2/config.json
+
+# Generated test audio
+*.wav
